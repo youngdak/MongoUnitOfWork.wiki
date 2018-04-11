@@ -202,7 +202,7 @@ class Program
         var booksPublishedIn2018 = libraryContext.Books.Collection.Get(x => x.Published.Contains("2018")).ToList();
 
         // Get all non-fiction books with first edition
-        var nonFictionBooksWithFirstEdition = libraryContext.Books.Collection.Get(x => x.Type.ToLower() == "non-fiction" && x.Edition == 1).ToList();
+        var nonFictionBooksWithFirstEdition = libraryContext.Books.Collection.Get(x => x.Type == "Non-fiction" && x.Edition == 1).ToList();
 
         var libraries = libraryContext.Libraries.Collection.Get().ToList();
         Print(libraries);

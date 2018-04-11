@@ -298,7 +298,7 @@ public class LibraryContext : MongoContext
 
 ### Multi Document Transaction
 
-MongoUnitOfWork supports multi-document transactions using two-phase commit from [MongoDB](https://docs.mongodb.com/manual/tutorial/perform-two-phase-commits/). To perform multi-document transactions, we pass true to the commit method of the LibraryContext instance like this:
+MongoUnitOfWork supports multi-document transactions using two-phase commit as described [here](https://docs.mongodb.com/manual/tutorial/perform-two-phase-commits/). To perform multi-document transactions, we pass true to the commit method of the LibraryContext instance like this:
 
 ```
 var library = new Library
